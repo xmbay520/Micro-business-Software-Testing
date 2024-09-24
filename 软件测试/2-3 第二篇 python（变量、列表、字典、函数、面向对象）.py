@@ -22,13 +22,24 @@
    pycharm的终端页面：python 2-4 第二篇 面向对象（案例- 房子和家具添加）.py
 8、快速写：type(age).print -回车
          =print(type(age))
-9、快捷方式：
-      11 导包：         选中 - alt+enter
+9、动态代码模板：
+        ① 创建：
+                file - settings - editor(live templates) - 右侧"+"  - live template：
+                        Abbreviation： 名称
+                        Descripti：    基本介绍（方便后期了解代码具体是什么内容）
+                        template text：复制粘贴代码内容
+                        define：       勾选 python
+                点击Apply - 点击ok
+        ② 使用：
+                新建.py文件 - 输入动态模板名称 - 回车
+        ③ 删除： file - settings - editor(live templates) - 选中 - 右侧"-"
+10、快捷方式：
+      11 导包：         选中 - alt + 回车
       12 美化json文件：  code - reformat code
-      13
-      14
-      15
-      16
+      13 查看源代码：    按住ctrl，点击目标代码
+      14 查看关键字：    print(help('keywords'))
+      15 替换：         ctrl + r
+      16 查看注释文档    view - quick documentation
       17
       18
       19
